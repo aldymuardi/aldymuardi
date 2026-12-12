@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="324" viewBox="0 0 1200 324" role="img" aria-labelledby="title desc">
+<title id="title">Aldy Muardi</title>
+<desc id="desc">Electrical engineering, computer vision and machine learning. Abstract connected sensing nodes in teal, blue and lavender.</desc>
+<defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#F5F8FC"/><stop offset="1" stop-color="#E7EFFA"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="322" rx="26" fill="url(#surface)" stroke="#DCE5EF"/>
+<g font-family="Segoe UI,Inter,Arial,sans-serif">
+<rect x="46" y="47" width="6" height="22" rx="3" fill="#227E78"/>
+<text x="65" y="64" fill="#52667E" font-size="15" font-weight="600" letter-spacing="2.4">ENGINEERING · VISION · LEARNING</text>
+<text x="44" y="139" fill="#182B43" font-size="60" font-weight="700" letter-spacing="-1.8">Aldy Muardi</text>
+<text x="46" y="182" fill="#52667E" font-size="21">Exploring computer vision through practical projects.</text>
+<rect x="46" y="222" width="198" height="40" rx="20" fill="#E3F2EE"/>
+<text x="145" y="247" text-anchor="middle" fill="#227E78" font-size="15" font-weight="600">Electrical engineering</text>
+<rect x="255" y="222" width="156" height="40" rx="20" fill="#E7EFFA"/>
+<text x="333" y="247" text-anchor="middle" fill="#416EAA" font-size="15" font-weight="600">Computer vision</text>
+<rect x="422" y="222" width="160" height="40" rx="20" fill="#EFEAF8"/>
+<text x="502" y="247" text-anchor="middle" fill="#7866A5" font-size="15" font-weight="600">Machine learning</text>
+</g>
+<g fill="none" stroke="#DCE5EF" stroke-width="2">
+<circle cx="1000" cy="162" r="106"/><circle cx="1000" cy="162" r="72" stroke-dasharray="4 9"/>
+<path d="M838 86H906L963 143M846 246H911L964 185M1037 140L1095 86H1150M1038 185L1095 246H1151"/>
+</g>
+<g fill="#E7EFFA" stroke="#416EAA" stroke-width="2"><rect x="966" y="128" width="68" height="68" rx="18"/></g>
+<g fill="none" stroke="#416EAA" stroke-width="2.5" stroke-linecap="round"><path d="M982 148V143H990M1010 143H1018V151M1018 175V181H1010M990 181H982V173"/><circle cx="1000" cy="162" r="8"/></g>
+<g fill="#E3F2EE" stroke="#227E78" stroke-width="2"><circle cx="838" cy="86" r="9"/><circle cx="846" cy="246" r="9"/></g>
+<g fill="#EFEAF8" stroke="#7866A5" stroke-width="2"><circle cx="1150" cy="86" r="9"/><circle cx="1151" cy="246" r="9"/></g>
+<circle cx="1000" cy="56" r="5" fill="#416EAA"/><circle cx="1000" cy="268" r="5" fill="#227E78"/>
+</svg>
