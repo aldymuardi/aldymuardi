@@ -1,19 +1,21 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg">
-  <img alt="Aldy Muardi — Electrical engineering, computer vision and machine learning" src="assets/profile-header-light.svg" width="100%">
+  <img alt="Aldy Muardi — Electrical engineering, AI, UAVs and robotics" src="assets/profile-header-light.svg" width="100%">
 </picture>
 
-I'm a master's student at **Fırat University**, with an electrical engineering background
-from **Universitas Tanjungpura**. I use Python to explore computer vision and machine
-learning problems, with a current focus on understanding traffic video.
+I'm a master's student in **Electrical and Electronic Engineering at Fırat University**.
+My interests bring together **AI, computer vision, UAVs and robotics**, especially for
+environmental monitoring and disaster resilience.
 
-I like projects where I can follow the whole process: prepare the data, examine the
-code, run the application, and explain where the results hold up or fall short.
+I founded **TerraVision Drones**, an initiative exploring AI-powered aerial monitoring
+for early wildfire detection. My earlier work includes IoT fire surveillance,
+agricultural drones and machine-learning-based sign-language translation.
 
 [LinkedIn](https://www.linkedin.com/in/aldymuardi/)
 · [Featured project](https://github.com/aldymuardi/bidirectional-vehicle-counting)
 · [Demo & results](https://github.com/aldymuardi/bidirectional-vehicle-counting#key-results)
+· [Research & experience](BACKGROUND.md)
 
 ## Featured project
 
@@ -42,18 +44,30 @@ counting errors, timing boundaries and limitations.
 · [Code walkthrough](https://github.com/aldymuardi/bidirectional-vehicle-counting/blob/main/docs/code_walkthrough.md)
 · [Release](https://github.com/aldymuardi/bidirectional-vehicle-counting/releases/tag/v1.0.0rc1)
 
-## Areas I'm exploring
+## Research interests
 
-| Computer vision | Applied machine learning | Engineering practice |
+| AI & computer vision | UAVs & robotics | IoT & control |
 | :--- | :--- | :--- |
-| Object detection, tracking and traffic-scene analysis | Data preparation, model evaluation and error analysis | Reproducible experiments and clear technical documentation |
+| Object detection, tracking and image-based monitoring | Aerial sensing, environmental monitoring and disaster resilience | Sensor integration, embedded systems and remote monitoring |
 
-## Background
+## Education
 
-- **Graduate study — Fırat University:** Electrical and Electronics Engineering Technologies.
-- **Undergraduate study — Universitas Tanjungpura:** Electrical Engineering, 2019–2024.
-- **Electric Car Team, Universitas Tanjungpura, 2021–2023:** electrical, control and instrumentation work.
-- **Earlier research:** Indonesian sign-language translation with machine learning, presented at the Indonesia Research and Innovation Fair in 2024.
+- **Fırat University** — Master's studies in Electrical and Electronic Engineering, September 2026–present.
+- **Universitas Tanjungpura** — Bachelor of Engineering in Electrical Engineering, 2019–2024. My thesis examined a machine-learning-based sign-language translation system for communication accessibility.
+
+## Selected experience
+
+| Role | Organization | Focus |
+| :--- | :--- | :--- |
+| Data Analyst Intern · 2023 | GoTo Impact Foundation | Interactive dashboards and analysis of bullying dynamics in educational settings |
+| AI Engineer Intern · 2022 | Achmad Zaky Foundation | Computer vision for image-based product recommendations |
+| Electronic and Control Engineer Intern · 2022 | PT. Arah Teknologi Indonesia | Unmanned aircraft development and introductory robotics teaching |
+
+I also chaired the Faculty of Engineering's **Drone Team** at Universitas Tanjungpura
+in 2022–2023 and worked on electrical and control activities in its **Electric Car Team**
+in 2021–2023.
+
+[Research projects, leadership, recognition and selected training →](BACKGROUND.md)
 
 ## Tools used in recent work
 
@@ -67,6 +81,10 @@ counting errors, timing boundaries and limitations.
   <img alt="Matplotlib" src="assets/tools/matplotlib.svg" height="32">
   <img alt="GitHub Actions" src="assets/tools/github-actions.svg" height="32">
 </p>
+
+My wider engineering background includes **TensorFlow, scikit-learn, Arduino,
+ESP microcontrollers, Raspberry Pi, MQTT/HTTP, circuit design and PID control**.
+The [background page](BACKGROUND.md#technical-background) groups these by application.
 
 ---
 
